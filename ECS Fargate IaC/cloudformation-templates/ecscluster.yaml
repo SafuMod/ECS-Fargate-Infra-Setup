@@ -117,7 +117,7 @@ Resources:
 Outputs:
   ECSCluster:
     Description: saf ECS Cluster
-    Value: !Ref safCluster
+    #Value: !Ref safCluster
     Export:
       Name: !Sub ${ApplicationCI}-ECSCluster
   ContainerSecurityGroup:
